@@ -1,0 +1,12 @@
+import { Component, CUSTOM_ELEMENTS_SCHEMA } from '@angular/core';
+
+@Component({
+  selector: 'app-sidebar',
+  imports: [],
+  templateUrl: './sidebar.component.html',
+  styleUrl: './sidebar.component.scss',
+  schemas: [CUSTOM_ELEMENTS_SCHEMA],
+})
+export class SidebarComponent {
+
+}

@@ -1,0 +1,27 @@
+/* Layout general */
+:host {
+  display: block;
+  height: 100vh;
+}
+
+/* Contenedor principal debajo del header */
+.body-container {
+  display: flex;
+  height: calc(100vh - 56px); /* altura del header */
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  min-width: 220px;
+  overflow-y: auto;
+}
+
+/* Contenido (remote) */
+.content {
+  flex: 1;
+  background-color: #F2F2F2;
+  overflow: auto;
+  padding: 16px;
+}

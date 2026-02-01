@@ -1,0 +1,41 @@
+.header {
+  display: flex;
+  align-items: center;
+  height: 56px;
+  padding: 0 16px;
+  border-bottom: 2px solid #005B96;
+}
+
+.logo-svg {
+  display: flex;
+  align-items: center;
+}
+
+.user-side {
+  margin-left: auto; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  & button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+  }
+
+}
+
+.name-user {
+  color: #0057DB;
+}
+
+.role-user {
+  color: #121212A6;
+}
+
+ath-avatar {
+  background-color: #EBEBE9;
+  border-radius: 50%;
+  padding: .4rem;
+}
